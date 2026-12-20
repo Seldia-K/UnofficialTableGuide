@@ -189,14 +189,14 @@ Celtic Jukeboxは、昔のお店に置かれていた音楽再生機器（ジュ
 
 ### リズムミニゲーム
 
-<p align="center"><img alt="リズム" src="./images/rhythm_active
-.jpg" width="250"></p>
+<p align="center"><img alt="リズム" src="./images/rhythm_active.jpg" width="250"></p>
 
 [各曲に設定されているミッション](#搭載された曲)をクリアした後、[TOPキャプチャホール](#-top-キャプチャホール)にヒットするとリズムミニゲームを開始できます。  
 アクティブになっていると上記画像の *RHYTHM* ライトが点滅して教えてくれます。  
 ※マルチボール中は開始できません。当然といえば当然ですが……。
 
 <p align="center"><img alt="リズムミニゲーム" src="./images/rhythm.jpg" width="250"></p>
+
 ミニゲームとしては見たまんまの音ゲーです。  
 左側の音符は下のラインに重なったタイミングで左フリッパーを押し、右の音符は右フリッパーを押します。
 
