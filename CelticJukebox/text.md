@@ -189,7 +189,7 @@ Celtic Jukeboxは、昔のお店に置かれていた音楽再生機器（ジュ
 
 ### リズムミニゲーム
 
-<p align="center"><img alt="リズムミニゲーム" src="./images/rhythm_active
+<p align="center"><img alt="リズム" src="./images/rhythm_active
 .jpg" width="250"></p>
 
 [各曲に設定されているミッション](#搭載された曲)をクリアした後、[TOPキャプチャホール](#-top-キャプチャホール)にヒットするとリズムミニゲームを開始できます。  
